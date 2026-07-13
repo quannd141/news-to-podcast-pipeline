@@ -1,0 +1,18 @@
+top_n: 8
+# Authority per source (default 1.0 when unlisted)
+source_weights:
+  hackernews: 2.0
+  devblogs-dotnet: 2.5
+  anthropic-news: 2.5
+  reddit/dotnet: 1.5
+  reddit/ExperiencedDevs: 1.2
+  newsapi: 1.0
+# My interests — case-insensitive substring match on title+summary
+keyword_boosts:
+  ".net": 2.0
+  "kubernetes": 1.5
+  "banking": 2.0
+  "payment": 1.5
+  "agent": 1.5
+  "claude": 1.5
+  "security": 1.0

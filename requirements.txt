@@ -1,0 +1,7 @@
+anthropic>=0.40
+python-dotenv>=1.0
+requests>=2.31
+feedparser>=6.0
+PyYAML>=6.0
+# optional, for audio episodes:
+# edge-tts>=6.1

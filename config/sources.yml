@@ -1,0 +1,13 @@
+# News sources. Add/remove freely — every fetcher degrades gracefully.
+rss:
+  - name: devblogs-dotnet
+    url: https://devblogs.microsoft.com/dotnet/feed/
+  - name: anthropic-news
+    url: https://www.anthropic.com/rss.xml
+hackernews_limit: 25
+reddit_subs:
+  - dotnet
+  - ExperiencedDevs
+newsapi_query: "fintech OR banking technology"
+# GitHub Pages base URL for the podcast feed (Settings -> Pages -> /docs):
+pages_base_url: https://YOUR_USERNAME.github.io/news-to-podcast-pipeline/podcast
